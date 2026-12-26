@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Mindoria"><title>Mindoria</title><rect width="1280" height="360" fill="#080808"/><g transform="translate(285 130)"><defs><clipPath id="height"><rect x="0" y="16.4" width="710" height="68.2"/></clipPath><clipPath id="split"><rect x="0" y="0" width="710" height="44.8"/><rect x="0" y="56.2" width="710" height="43.8"/></clipPath></defs><g clip-path="url(#height)" fill="none" stroke="#FFFFFF" stroke-width="7.2" stroke-linecap="butt" stroke-linejoin="miter">
+<path d="M18 84.6 V20 L50 60 L83 20 V84.6"/>
+<path d="M132 16.4 V84.6"/>
+<path d="M182 84.6 V20 L236 81 V16.4"/>
+<path d="M282 20 H303 C322 20 339 33 339 50.5 S322 81 303 81 H282"/>
+<path d="M379 50.5 A34 30.5 0 0 1 447 50.5 A34 30.5 0 0 1 379 50.5" clip-path="url(#split)"/>
+<path d="M492 84.6 V20 H519 C535 20 545 27 545 38 C545 50 535 56 519 56 H492 M518 56 L548 84.6"/>
+<path d="M585 16.4 V84.6"/>
+<path d="M626 84.6 L659 20 L692 84.6"/>
+</g></g></svg>
